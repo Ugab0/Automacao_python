@@ -1,2 +1,5 @@
 # Rep.Python
-teste de repositório Git/Github
+
+Usado para ler uma base de dados.
+Automação usando apenas python.
+Código simples (;
